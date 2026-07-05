@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SneakMax</title>
+    <link rel="stylesheet" href="./style.css"></link>
+</head>
+<body>
+    <section class="hero">
+    <header class="header">
+        <nav class="navigation">
+            <a class="page__logo" href="#">
+                <img src="./images/logo.svg" alt="Текстовый логотип">
+            </a>
+            <ul class="navigation__list">
+                <li class="navigation__item">
+                    <a class="navigation__link" href="#">Каталог</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="navigation__link" href="#">О нас</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="navigation__link" href="#">Подбор товара</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="navigation__link" href="#">Наша команда</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="navigation__link" href="#">Доставка и оплата</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="navigation__link" href="#">Контакты</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="navigation__link shopping-cast" href="#">Корзина</a>
+                    <span class="favorite-bandage">1</span>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <h2 class="title header__title">Кроссовки известных брендов<br> с доставкой по России и СНГ</h2>
+    <p class="header__subtitle">Мы продаем кроссовки брендов Nike, Adidas, Puma, Reebok,<br> Converse и многие другие по низким ценам</p>
+    <button class="button button--primary header__button">Перейти к покупкам</button>
+    </section>
+
+    <main class="main">
+        <section class="catalog">
+            <h2 class="title catalog__title">Каталог</h2>
+            <div class="filter">
+                <form action="#" method="get">
+                    <h3 class="filter__title">Подбор<br> по параметрам</h3>
+                    <fieldset class="price">
+                        <legend class="price__title">Цена, руб</legend>
+                        <div class="price-wrapper">
+                            <label class="min-price-control">
+                                <input 
+                                    class="price-input min-price" 
+                                    type="text" 
+                                    name="min-price" 
+                                    placeholder="1850"
+                                >
+                            </label>
+                            <label class="max-price-control">
+                                <input 
+                                    class="price-input 
+                                    max-price" 
+                                    type="text" 
+                                    name="max-price" 
+                                    placeholder="25768"
+                                >
+                            </label>
+                        </div>   
+                    </fieldset>
+                    <fieldset class="gender">
+                        <legend class="gender__title">Пол</legend>
+                        <label class="control">
+                            <input 
+                                class="control-input visually-hidden" 
+                                type="radio" 
+                                name="gender" 
+                                value="man"
+                            >
+                            <span class="control-mark"></span>
+                            <span class="control-text">мужской</span>
+                        </label>
+                        <label class="control">
+                            <input 
+                                class="control-input visually-hidden" 
+                                type="radio" 
+                                name="gender" 
+                                value="female" 
+                                checked
+                            >
+                            <span class="control-mark"></span>
+                            <span class="control-text">женский</span>
+                        </label>
+                    </fieldset>
+                    <fieldset class="size">
+                        <legend class="size__title">Размер</legend>
+                        <ul class="size__list">
+                            <li class="size__item">35</li>
+                            <li class="size__item">36</li>
+                            <li class="size__item">37</li>
+                            <li class="size__item">38</li>
+                            <li class="size__item">39</li>
+                            <li class="size__item">40</li>
+                            <li class="size__item">41</li>
+                            <li class="size__item">42</li>
+                            <li class="size__item">43</li>
+                        </ul>
+                    </fieldset>
+                    <button 
+                        class="button button--secondary catalog__submit" 
+                        type="submit">Применить
+                    </button>
+                    <button 
+                        class="button button--fourth catalog__reset" 
+                        type="reset">Сбросить
+                    </button>
+                </form>
+            </div>
+            <div class="content">
+                <ul class="content__list">
+                    <li class="content__item">
+                        <div class="card">
+                            <img class="card__picture" 
+                                src="./images/card.jpg" 
+                                alt="Кроссовок"
+                                width="280"
+                                height="293"
+                            >
+                            <h3 class="card__name">Кроссовки Nike Air Force 1 '07 QS</h3>
+                            <div class="card__price">11 000 р </div>
+                        </div>
+                    </li>
+                    <li class="content__item">
+                        <div class="card">
+                            <img class="card__picture" 
+                                src="./images/card.jpg" 
+                                alt="Кроссовок"
+                                width="280"
+                                height="293"
+                            >
+                            <h3 class="card__name">Кроссовки Nike Air Force 1 '07 QS</h3>
+                            <div class="card__price">11 000 р </div>
+                        </div>
+                    </li>
+                    <li class="content__item">
+                        <div class="card">
+                            <img class="card__picture" 
+                                src="./images/card.jpg" 
+                                alt="Кроссовок"
+                                width="280"
+                                height="293"
+                            >
+                            <h3 class="card__name">Кроссовки Nike Air Force 1 '07 QS</h3>
+                            <div class="card__price">11 000 р </div>
+                        </div>
+                    </li>
+                    <li class="content__item">
+                        <div class="card">
+                            <img class="card__picture" 
+                                src="./images/card.jpg" 
+                                alt="Кроссовок"
+                                width="280"
+                                height="293"
+                            >
+                            <h3 class="card__name">Кроссовки Nike Air Force 1 '07 QS</h3>
+                            <div class="card__price">11 000 р </div>
+                        </div>
+                    </li>
+                    <li class="content__item">
+                        <div class="card">
+                            <img class="card__picture" 
+                                src="./images/card.jpg" 
+                                alt="Кроссовок"
+                                width="280"
+                                height="293"
+                            >
+                            <h3 class="card__name">Кроссовки Nike Air Force 1 '07 QS</h3>
+                            <div class="card__price">11 000 р </div>
+                        </div>
+                    </li>
+                    <li class="content__item">
+                        <div class="card">
+                            <img class="card__picture" 
+                                src="./images/card.jpg" 
+                                alt="Кроссовок"
+                                width="280"
+                                height="293"
+                            >
+                            <h3 class="card__name">Кроссовки Nike Air Force 1 '07 QS</h3>
+                            <div class="card__price">11 000 р </div>
+                        </div>
+                    </li>
+                    <li class="content__item">
+                        <div class="card">
+                            <img class="card__picture" 
+                                src="./images/card.jpg" 
+                                alt="Кроссовок"
+                                width="280"
+                                height="293"
+                            >
+                            <h3 class="card__name">Кроссовки Nike Air Force 1 '07 QS</h3>
+                            <div class="card__price">11 000 р </div>
+                        </div>
+                    </li>
+                    <li class="content__item">
+                        <div class="card">
+                            <img class="card__picture" 
+                                src="./images/card.jpg" 
+                                alt="Кроссовок"
+                                width="280"
+                                height="293"
+                            >
+                            <h3 class="card__name">Кроссовки Nike Air Force 1 '07 QS</h3>
+                            <div class="card__price">11 000 р </div>
+                        </div>
+                    </li>
+                    <li class="content__item">
+                        <div class="card">
+                            <img class="card__picture" 
+                            src="./images/card.jpg" 
+                            alt="Кроссовок"
+                            width="280"
+                            height="293"
+                        >
+                            <h3 class="card__name">Кроссовки Nike Air Force 1 '07 QS</h3>
+                            <div class="card__price">11 000 р </div>
+                        </div>
+                    </li>
+                </ul>
+                <button type="submit" class="button button--primary content__button">Показать еще</button>
+            </div>
+        </section>
+
+        <section class="about">
+            <h2 class="title about__title">Пара слов о нас</h2>
+            <p class="about__subtitle">Спорт держит нас в форме. Учит дисциплине. Объединяет нас. Через спорт мы можем менять жизни. В том числе с помощью воодушевляющих историй спортсменов. Чтобы помочь тебе подняться и двигаться вперед. </p>
+            <img class="about__picture" src="./images/about-picture.png" alt="Мужчина в кедах слушает музыку">
+            <div class="about__decoration"></div>
+        </section>
+
+        <section class="quiz">
+            <h2 class="title quiz__title">Мы подберем идеальную пару для вас</h2>
+            <p class="quiz__subtitle">Ответьте на три вопроса и мы вышлем каталог с самыми подходящими для вас моделями </p>
+            <form action="#">
+                <fieldset class="quiz__table">
+                    <legend class="quiz__question">Какой тип кроссовок рассматриваете?</legend>
+                    <ul class="quiz__list">
+                        <li class="quiz__item">
+                            <label class="quiz__control">
+                                <img 
+                                    class="quiz__picture" 
+                                    src="./images/pretty-boots.jpg" 
+                                    alt="Красивый кроссовок" 
+                                    width="280" 
+                                    height="120"
+                                >
+                                <div class="control">
+                                    <input class="control-input" type="radio" name="quiz__input">
+                                    <span class="control-mark"></span>
+                                    <span class="control-text">кеды</span>
+                                </div>
+                            </label>
+                        </li>
+                        <li class="quiz__item">
+                            <label class="quiz__control">
+                                <img 
+                                    class="quiz__picture" 
+                                    src="./images/pretty-boots.jpg" 
+                                    alt="Красивый кроссовок" 
+                                    width="280" 
+                                    height="120"
+                                >
+                                <div class="control">
+                                    <input class="control-input" type="radio" name="quiz__input">
+                                    <span class="control-mark"></span>
+                                    <span class="control-text">кеды</span>
+                                </div>
+                            </label>
+                        </li>
+                        <li class="quiz__item">
+                            <label class="quiz__control">
+                                <img 
+                                    class="quiz__picture" 
+                                    src="./images/pretty-boots.jpg" 
+                                    alt="Красивый кроссовок" 
+                                    width="280" 
+                                    height="120"
+                                >
+                                <div class="control">
+                                    <input class="control-input" type="radio" name="quiz__input">
+                                    <span class="control-mark"></span>
+                                    <span class="control-text">кеды</span>
+                                </div>
+                            </label>
+                        </li>
+                        <li class="quiz__item">
+                            <label class="quiz__control">
+                                <img 
+                                    class="quiz__picture" 
+                                    src="./images/pretty-boots.jpg" 
+                                    alt="Красивый кроссовок" 
+                                    width="280" 
+                                    height="120"
+                                >
+                                <div class="control">
+                                    <input class="control-input" type="radio" name="quiz__input">
+                                    <span class="control-mark"></span>
+                                    <span class="control-text">кеды</span>
+                                </div>
+                            </label>
+                        </li>
+                        <li class="quiz__item">
+                            <label class="quiz__control">
+                                <img 
+                                    class="quiz__picture" 
+                                    src="./images/pretty-boots.jpg" 
+                                    alt="Красивый кроссовок" 
+                                    width="280" 
+                                    height="120"
+                                >
+                                <div class="control">
+                                    <input class="control-input" type="radio" name="quiz__input">
+                                    <span class="control-mark"></span>
+                                    <span class="control-text">кеды</span>
+                                </div>
+                            </label>
+                        </li>
+                        <li class="quiz__item">
+                            <label class="quiz__control">
+                                <img 
+                                    class="quiz__picture" 
+                                    src="./images/pretty-boots.jpg" 
+                                    alt="Красивый кроссовок" 
+                                    width="280" 
+                                    height="120"
+                                >
+                                <div class="control">
+                                    <input class="control-input" type="radio" name="quiz__input">
+                                    <span class="control-mark"></span>
+                                    <span class="control-text">кеды</span>
+                                </div>
+                            </label>
+                        </li>
+                    </ul>
+                </fieldset>
+                <footer class="quiz__footer">
+                    <div class="quiz__information">
+                        <span>1</span>из
+                        <span>3</span>
+                    </div>
+                    <button class="button button--third quiz__button">Следующий шаг</button>
+                </footer>
+            </form>
+        </section>
+
+        <section class="team">
+            <h2 class="title team__title">Наша команда</h2>
+            <ul class="team__list">
+                <li class="team__item">
+                    <img class="team__photo" src="./images/team-person1.jpg" alt="Описание картинки">
+                    <div class="team__person">Максим Золотарев</div>
+                    <div class="team__role">Администратор</div>
+                </li>
+                <li class="team__item">
+                    <img class="team__photo" src="./images/team-person2.jpg" alt="Описание картинки">
+                    <div class="team__person">Максим Золотарев</div>
+                    <div class="team__role">Администратор</div>
+                </li>
+                <li class="team__item">
+                    <img class="team__photo" src="./images/team-person3.jpg" alt="Описание картинки">
+                    <div class="team__person">Максим Золотарев</div>
+                    <div class="team__role">Администратор</div>
+                </li>
+                <li class="team__item">
+                    <img class="team__photo" src="./images/team-person4.jpg" alt="Описание картинки">
+                    <div class="team__person">Максим Золотарев</div>
+                    <div class="team__role">Администратор</div>
+                </li>
+                <li class="team__item">
+                    <img class="team__photo" src="./images/team-person5.jpg" alt="Описание картинки">
+                    <div class="team__person">Максим Золотарев</div>
+                    <div class="team__role">Администратор</div>
+                </li>
+                <li class="team__item">
+                    <img class="team__photo" src="./images/team-person6.jpg" alt="Описание картинки">
+                    <div class="team__person">Максим Золотарев</div>
+                    <div class="team__role">Администратор</div>
+                </li>
+            </ul>
+            <div class="team__decoration"></div>
+        </section>
+
+        <section class="faq">
+            <h2 class="title faq__title">Часто задаваемые вопросы</h2>
+            <ul class="faq__list">
+                <li class="faq__item faq__item--active">
+                    <div class="faq__text">
+                        <h3 class="faq__question">Вопрос 1</h3>
+                        <div class="plus-cross-btn">
+                            <div class="line line-h"></div>
+                            <div class="line line-v"></div>
+                        </div>
+                    </div>
+                    <p class="faq__answer">А это ответ 1: в комплексе функционируют 6 детских садов с площадками, воспитателями и всякими другими людьми</p>
+                </li>
+                <li class="faq__item">
+                    <div class="faq__text">
+                        <h3 class="faq__question">Вопрос 2</h3>
+                        <div class="plus-cross-btn">
+                            <div class="line line-h"></div>
+                            <div class="line line-v"></div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <section class="contacts">
+            <address class="contacts__information">
+                <h2 class="contacts__title">Контакты</h2>
+                <ul class="contacts__list">
+                    <li class="contacts__item">
+                        <p class="contacts__department">
+                            <span class="contacts__name">Главный офис</span>
+                            <span class="contacts__icon"></span>
+                        </p>
+                        <a class="contacts__telephone" href="tel:+74990000000">+7 800 789 89 89</a>
+                        <p class="contacts__address">г. Санкт-Петербург, Комсомольская, 43 к1</p>
+                    </li>
+                    <li class="contacts__item">
+                        <p class="contacts__department">отдел продаж</p>
+                        <a class="contacts__telephone" href="tel:+74990000000">+7 800 789 89 89</a>
+                        <p class="contacts__address">г. Санкт-Петербург, Комсомольская, 43 к1</p>
+                    </li>
+                </ul>
+                <ul class="social__list">
+                    <li class="social__item">
+                        <a class="social__link social-vk" href="" target="_blank" rel="noreferrer noopener">
+                            <span class="visually-hidden">Вконтакте</span>
+                        </a>
+                    </li>
+                    <li class="social__item">
+                        <a class="social__link social-instagram" href="" target="_blank" rel="noreferrer noopener">
+                            <span class="visually-hidden">Инстаграм</span>
+                        </a>
+                    </li>
+                </ul>
+            </address>
+            <div class="map">
+                <img src="./images/map-picture.png" alt="" width="680" height="480">
+            </div>  
+        </section>
+
+        <section class="insta">
+            <h2 class="insta__title visually-hidden"></h2>
+            <section class="feedback">
+                <h3 class="title feedback__title">Есть вопросы?</h3>
+                <p class="feedback__subtitle">Заполните форму, и наш<br> менеджер свяжется с вами</p>
+                <form class="feedback__form" action="" method="POST">
+                    <input 
+                        class="feedback__name" 
+                        type="text" 
+                        name="feedback__name"
+                        placeholder="Ваше имя"
+                        required
+                        autocomplete="name" 
+                    >
+                    <input 
+                        class="feedback__telephone" 
+                        type="tel" 
+                        name="feedback__telephone"
+                        placeholder="Номер телефона"
+                        required
+                        autocomplete="tel"
+                    >
+                    <button class="button button--primary feedback__button" type="submit">Отправить</button>
+                </form>
+            </section>
+            <section class="gallery">
+                <h3 class="gallery__title visually-hidden"></h3>
+                <img class="gallery__logo" src="./images/gallery-instagram.svg" alt="Логотип Инстаграма">
+                <ul class="gallery__list">
+                    <li class="gallery__item">
+                        <img class="gallery__picture" src="./images/gallery1.jpg" alt="ваза с цветами" width="157" height="161">
+                    </li>
+                    <li class="gallery__item">
+                        <img class="gallery__picture" src="./images/gallery2.jpg" alt="фейверк" width="157" height="161">
+                    </li>
+                    <li class="gallery__item gallery__item--current">
+                        <img class="gallery__picture" src="./images/gallery3.jpg" alt="собака смотрит в камеру" width="330" height="337">
+                    </li>
+                    <li class="gallery__item">
+                        <img class="gallery__picture" src="./images/gallery4.jpg" alt="внутри музея" width="157" height="161">
+                    </li>
+                    <li class="gallery__item">
+                        <img class="gallery__picture" src="./images/gallery5.jpg" alt="магазин, а позади многоэтажка" width="157" height="161">
+                    </li>
+                </ul>
+            </section>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <nav class="navigation navigation--secondary">
+                <a class="page__logo" href="#">
+                    <img src="./images/logo.svg" alt="Текстовый логотип">
+                </a>
+                <ul class="navigation__list">
+                    <li class="navigation__item">
+                        <a class="navigation__link" href="#">Каталог</a>
+                    </li>
+                    <li class="navigation__item">
+                        <a class="navigation__link" href="#">О нас</a>
+                    </li>
+                    <li class="navigation__item">
+                        <a class="navigation__link" href="#">Подбор товара</a>
+                    </li>
+                    <li class="navigation__item">
+                        <a class="navigation__link" href="#">Наша команда</a>
+                    </li>
+                    <li class="navigation__item">
+                        <a class="navigation__link" href="#">Доставка и оплата</a>
+                    </li>
+                    <li class="navigation__item">
+                        <a class="navigation__link" href="#">Контакты</a>
+                    </li>
+                    <li class="navigation__item">
+                        <a class="navigation__link shopping-cast" href="#">Корзина</a>
+                        <span class="favorite-bandage">1</span>
+                    </li>
+                </ul>
+        </nav>
+    </footer>
+<script src="./index.js"></script>
+</body>
+</html>
