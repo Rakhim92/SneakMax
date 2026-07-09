@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SneakMax</title>
-    <link rel="stylesheet" href="./style.css"></link>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
     <section class="hero">
@@ -39,7 +39,7 @@
             </ul>
         </nav>
     </header>
-    <h2 class="title header__title">Кроссовки известных брендов<br> с доставкой по России и СНГ</h2>
+    <h1 class="title header__title">Кроссовки известных брендов<br> с доставкой по России и СНГ</h1>
     <p class="header__subtitle">Мы продаем кроссовки брендов Nike, Adidas, Puma, Reebok,<br> Converse и многие другие по низким ценам</p>
     <button class="button button--primary header__button">Перейти к покупкам</button>
     </section>
@@ -250,7 +250,7 @@
                     <legend class="quiz__question">Какой тип кроссовок рассматриваете?</legend>
                     <ul class="quiz__list">
                         <li class="quiz__item">
-                            <label class="quiz__control">
+                            <div class="quiz__control">
                                 <img 
                                     class="quiz__picture" 
                                     src="./images/pretty-boots.jpg" 
@@ -263,10 +263,10 @@
                                     <span class="control-mark"></span>
                                     <span class="control-text">кеды</span>
                                 </div>
-                            </label>
+                            </div>
                         </li>
                         <li class="quiz__item">
-                            <label class="quiz__control">
+                            <div class="quiz__control">
                                 <img 
                                     class="quiz__picture" 
                                     src="./images/pretty-boots.jpg" 
@@ -279,10 +279,10 @@
                                     <span class="control-mark"></span>
                                     <span class="control-text">кеды</span>
                                 </div>
-                            </label>
+                            </div>
                         </li>
                         <li class="quiz__item">
-                            <label class="quiz__control">
+                            <div class="quiz__control">
                                 <img 
                                     class="quiz__picture" 
                                     src="./images/pretty-boots.jpg" 
@@ -295,10 +295,10 @@
                                     <span class="control-mark"></span>
                                     <span class="control-text">кеды</span>
                                 </div>
-                            </label>
+                            </div>
                         </li>
                         <li class="quiz__item">
-                            <label class="quiz__control">
+                            <div class="quiz__control">
                                 <img 
                                     class="quiz__picture" 
                                     src="./images/pretty-boots.jpg" 
@@ -311,10 +311,10 @@
                                     <span class="control-mark"></span>
                                     <span class="control-text">кеды</span>
                                 </div>
-                            </label>
+                            </div>
                         </li>
                         <li class="quiz__item">
-                            <label class="quiz__control">
+                            <div class="quiz__control">
                                 <img 
                                     class="quiz__picture" 
                                     src="./images/pretty-boots.jpg" 
@@ -327,10 +327,10 @@
                                     <span class="control-mark"></span>
                                     <span class="control-text">кеды</span>
                                 </div>
-                            </label>
+                            </div>
                         </li>
                         <li class="quiz__item">
-                            <label class="quiz__control">
+                            <div class="quiz__control">
                                 <img 
                                     class="quiz__picture" 
                                     src="./images/pretty-boots.jpg" 
@@ -343,7 +343,7 @@
                                     <span class="control-mark"></span>
                                     <span class="control-text">кеды</span>
                                 </div>
-                            </label>
+                            </div>
                         </li>
                     </ul>
                 </fieldset>
@@ -420,9 +420,10 @@
         </section>
 
         <section class="contacts">
-            <address class="contacts__information">
+            <div class="contacts__information">
                 <h2 class="contacts__title">Контакты</h2>
-                <ul class="contacts__list">
+                <address>
+                    <ul class="contacts__list">
                     <li class="contacts__item">
                         <p class="contacts__department">
                             <span class="contacts__name">Главный офис</span>
@@ -436,31 +437,32 @@
                         <a class="contacts__telephone" href="tel:+74990000000">+7 800 789 89 89</a>
                         <p class="contacts__address">г. Санкт-Петербург, Комсомольская, 43 к1</p>
                     </li>
-                </ul>
-                <ul class="social__list">
-                    <li class="social__item">
-                        <a class="social__link social-vk" href="" target="_blank" rel="noreferrer noopener">
-                            <span class="visually-hidden">Вконтакте</span>
-                        </a>
-                    </li>
-                    <li class="social__item">
-                        <a class="social__link social-instagram" href="" target="_blank" rel="noreferrer noopener">
-                            <span class="visually-hidden">Инстаграм</span>
-                        </a>
-                    </li>
-                </ul>
-            </address>
+                    </ul>
+                    <ul class="social__list">
+                        <li class="social__item">
+                            <a class="social__link social-vk" href="" target="_blank" rel="noreferrer noopener">
+                                <span class="visually-hidden">Вконтакте</span>
+                            </a>
+                        </li>
+                        <li class="social__item">
+                            <a class="social__link social-instagram" href="" target="_blank" rel="noreferrer noopener">
+                                <span class="visually-hidden">Инстаграм</span>
+                            </a>
+                        </li>
+                    </ul>
+                </address>
+            </div>
             <div class="map">
                 <img src="./images/map-picture.png" alt="" width="680" height="480">
             </div>  
         </section>
 
         <section class="insta">
-            <h2 class="insta__title visually-hidden"></h2>
+            <h2 class="insta__title visually-hidden">Обратная связь</h2>
             <section class="feedback">
                 <h3 class="title feedback__title">Есть вопросы?</h3>
                 <p class="feedback__subtitle">Заполните форму, и наш<br> менеджер свяжется с вами</p>
-                <form class="feedback__form" action="" method="POST">
+                <form class="feedback__form" action="https://echo.htmlacademy.ru" method="POST">
                     <input 
                         class="feedback__name" 
                         type="text" 
@@ -481,7 +483,7 @@
                 </form>
             </section>
             <section class="gallery">
-                <h3 class="gallery__title visually-hidden"></h3>
+                <h3 class="gallery__title visually-hidden">Переходите в наш инстаграм</h3>
                 <img class="gallery__logo" src="./images/gallery-instagram.svg" alt="Логотип Инстаграма">
                 <ul class="gallery__list">
                     <li class="gallery__item">
